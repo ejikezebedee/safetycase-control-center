@@ -1,8 +1,24 @@
 # SafetyCase Control Center
 
+![SafetyCase Control Center product cover](assets/safetycase-product-cover.png)
+
+![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178c6)
+![React](https://img.shields.io/badge/Frontend-React-149eca)
+![Express](https://img.shields.io/badge/Backend-Express-111827)
+![License](https://img.shields.io/badge/License-MIT-16a34a)
+
 SafetyCase Control Center is a local-first safety assurance, compliance evidence, hazard tracking, requirements traceability, and release-readiness platform for AI-enabled and autonomous-system engineering teams.
 
 It helps teams register a system, define requirements, log hazards, classify risks, link mitigations, track evidence metadata, capture approval decisions, and generate Markdown safety case reports.
+
+## Built With
+
+- Programming language: TypeScript
+- Frontend: React, Vite, lucide-react
+- Backend: Node.js, Express, Zod
+- Testing: Vitest, Testing Library, Supertest
+- Quality gates: ESLint, Prettier, TypeScript compiler, local secret scan
+- Storage: Local JSON files with atomic writes
 
 ## Who It Is For
 
