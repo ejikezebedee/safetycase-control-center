@@ -1,0 +1,235 @@
+:root {
+  color: #18211f;
+  background: #f4f1ea;
+  font-family: "Aptos", "Segoe UI", sans-serif;
+  letter-spacing: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  align-items: center;
+  background: #1d3b35;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 14px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+input {
+  background: #fff;
+  border: 1px solid #b8c3bc;
+  color: #18211f;
+  min-height: 38px;
+  padding: 8px 10px;
+  width: 100%;
+}
+
+.auth-shell {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.auth-panel {
+  background: #fbfaf6;
+  border: 1px solid #c9d2cc;
+  max-width: 520px;
+  padding: 32px;
+  width: 100%;
+}
+
+.auth-panel h1,
+header h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 0.95;
+  margin: 12px 0;
+}
+
+.mark {
+  color: #9b3d27;
+}
+
+.auth-panel form,
+.form-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+aside {
+  background: #10211e;
+  color: #f8f4e8;
+  padding: 18px;
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+aside button {
+  background: transparent;
+  border-left: 3px solid transparent;
+  justify-content: flex-start;
+  margin: 2px 0;
+  width: 100%;
+}
+
+aside button.active {
+  background: #21463f;
+  border-left-color: #e2b84b;
+}
+
+.workspace {
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+}
+
+header {
+  align-items: end;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+header p {
+  color: #58645f;
+  max-width: 980px;
+}
+
+.metrics {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.metrics article,
+.card,
+.banner {
+  background: #fbfaf6;
+  border: 1px solid #c9d2cc;
+  padding: 16px;
+}
+
+.metrics span {
+  color: #63716b;
+  display: block;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+}
+
+.metrics strong {
+  display: block;
+  font-size: 1.55rem;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+.form h2,
+.settings h2 {
+  margin-top: 0;
+}
+
+.form-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+label {
+  color: #42514c;
+  display: grid;
+  font-size: 0.82rem;
+  gap: 6px;
+  text-transform: capitalize;
+}
+
+.table {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td,
+th {
+  border-bottom: 1px solid #d9dfda;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: #5d6a65;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+}
+
+.report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+pre {
+  background: #10211e;
+  color: #f8f4e8;
+  max-height: 520px;
+  overflow: auto;
+  padding: 18px;
+  width: 100%;
+}
+
+.error,
+.banner {
+  color: #9b3d27;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  aside {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+
+  .metrics,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
